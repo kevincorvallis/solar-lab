@@ -1347,7 +1347,7 @@ int main(int argc, char *argv[])
                 {
                     //=========================SAVING TO output.txt============================================
                     fprintf(f, "%.6f\t",spa.jd);
-                    fprintf(f, "%d/%d/%d\t%d:%d:%d\t", spa.year, spa.month, spa.day, 
+                    fprintf(f, "%d/%d/%d\t%d:%d:%.0f\t", spa.year, spa.month, spa.day,
                     spa.hour, spa.minute, spa.second);
                     // fprintf(f, "L:             %.6e degrees\n",spa.l);
                     // fprintf(f, "B:             %.6e degrees\n",spa.b);
